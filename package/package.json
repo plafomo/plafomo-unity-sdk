@@ -1,0 +1,19 @@
+{
+  "name": "pl.com.plafomo-sdk",
+  "version": "0.1.0",
+  "displayName": "Plafomo SDK",
+  "description": "Client-direct achievement unlock reporter for Plafomo. Players enter their personal API key once; the game reports earned achievements directly to Plafomo using plf-minute-v1 minute auth — no developer server required.",
+  "unity": "2021.3",
+  "documentationUrl": "https://www.plafomo.com/",
+  "dependencies": {},
+  "keywords": [
+    "plafomo",
+    "achievements",
+    "ingest",
+    "unlock",
+    "console"
+  ],
+  "author": {
+    "name": "Plafomo"
+  }
+}
