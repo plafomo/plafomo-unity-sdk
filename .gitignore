@@ -1,0 +1,7 @@
+# Build artifacts
+bin/
+obj/
+*.user
+.vs/
+
+# Keep dist/ tracked (deliverable archive) — do NOT ignore dist.
